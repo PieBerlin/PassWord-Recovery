@@ -51,6 +51,7 @@ void threadmain(int16 _nid){
             if (!strcmp(pw,thehash)){
                 // report found password
                 strncpy(thepassword, testpw,7);
+                
                 put(correct, 1);
             }
             n++;
@@ -59,7 +60,7 @@ void threadmain(int16 _nid){
                 fflush(stdout);
             }
             if ((unsigned long int)get(correct)){
-                printf("[%d] Found the right pw , exiting", nid);
+                printf("[%d] Found the right pw , exiting\n", nid);
                 // exit(0);
                 return;
             }
